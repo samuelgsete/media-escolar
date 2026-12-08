@@ -1,0 +1,53 @@
+div.campo {
+    margin: 8px 0;
+    position: relative;
+}
+
+div.campo > * {
+    display: block;
+}
+
+div.campo:focus-within > .destaque {
+    color: var(--cor-primaria);
+    transform: translateY(-2px);
+}
+
+div.campo > label {
+    color: var(--cor-titulo);
+    font-size: 15px;
+    font-weight: 700;
+    padding-bottom: 4px;
+    transition: all 0.4s;
+}
+
+div.campo > .entrada {
+    width: 100%;
+    padding: 15px 15px 15px 35px;
+    font-size: 17px;
+    border-radius: 15px;
+    border: 2.5px solid var(--cor-borda);
+    color: var(--cor-titulo);
+    background-color: var(--cor-superficie);
+    transition: all 0.4s;
+}
+
+div.campo > .entrada:hover {
+    border-color: var(--cor-primaria-suave);
+}
+
+div.campo > .entrada:focus {
+    outline: none;
+    border-color: var(--cor-primaria);
+    background-color: var(--cor-primaria-opaca);
+    box-shadow: var(--cor-sombra) 0px 1px 2px 0px;
+}
+
+div.campo > span.icone {
+    position: absolute;
+    bottom: 15px;
+    left: 10px;
+    color: var(--cor-texto);
+    font-size: 22px;
+    pointer-events: none;
+    transition: all 0.4s;
+}

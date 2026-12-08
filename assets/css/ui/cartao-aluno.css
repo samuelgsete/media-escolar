@@ -1,0 +1,38 @@
+div.avatar {
+    width: 45px;
+    height: 45px;
+    color: var(--cor-superficie);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    position: absolute;
+    left: 15px;
+    top: 15px;
+    cursor: pointer;
+    background-color: var(--cor-primaria);
+}
+
+div.cartao-aluno {
+    position: relative;
+    padding: 15px 15px 15px 80px;
+    border-radius: 18px;
+    border: 2px solid var(--cor-primaria-suave);
+}
+
+div.cartao-aluno > p.nome {
+    font-weight: 700;
+    font-size: 17px;
+    color: var(--cor-subtitulo);
+}
+
+div.cartao-aluno > p.disciplina {
+    font-size: 14px;
+    margin-top: 3px;
+    color: var(--cor-texto);
+}
+
+div.cartao-aluno > p.disciplina > span.icone {
+    vertical-align: middle;
+    font-size: 18px;
+}

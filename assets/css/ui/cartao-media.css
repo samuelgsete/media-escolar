@@ -1,0 +1,84 @@
+div.cartao-media {
+    position: relative;
+    padding: 15px;
+    margin: 15px 0 10px;
+    background-color: var(--cor-neutra);
+    box-shadow: var(--cor-sombra) 0px 1px 2px 0px;
+}
+
+div.situacao {
+    position: absolute;
+    top: 41px;
+    right: 16px;
+    font-size: 13px;
+    font-weight: 700;
+    width: fit-content;
+    padding: 8px 16px;
+    border-radius: 20px;
+    color: var(--cor-superficie);
+    background-color: var(--cor-primaria-escura);
+}
+
+p.rotulo-media {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--cor-subtitulo);
+}
+
+h1.media {
+    font-weight: 800;
+    font-size: 45px;
+    cursor: pointer;
+    color: var(--cor-subtitulo);
+}
+
+div.barra-progresso {
+    margin: 4px 0;
+    width: 100%;
+    height: 12px;
+    border-radius: 10px;
+    background-color: var(--cor-primaria-opaca);
+}
+
+div.percentual {
+    width: 50%;
+    height: 12px;
+    border-radius: 10px;
+    background-color: var(--cor-aprovado);
+}
+
+div.marcador {
+    position: absolute;
+    right: 30%;
+    top: 81px;
+    width: 5px;
+    height: 25px;
+    border-radius: 10px;
+    background-color: var(--cor-subtitulo);
+}
+
+div.legenda > * {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--cor-texto);
+}
+
+div.legenda {
+    width: 100%;
+    display: flex;
+    padding: 8px 0;
+}
+
+div.legenda > .inicio {
+    width: 62%;
+}
+
+div.legenda > .minimo {
+    width: 20%;
+    text-align: center;
+}
+
+div.legenda > .maximo {
+    text-align: right;
+    width: 18%;
+}

@@ -1,0 +1,6 @@
+@import url('base.css');
+
+div.linha {
+    display: flex;
+    gap: 10px;
+}

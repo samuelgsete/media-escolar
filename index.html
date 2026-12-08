@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+        <link rel="stylesheet" href="assets/css/index.css">
+        <title>Descubra sua situação escolar</title>
+    </head>
+    <body>
+        <div id="conteudo">
+            <section>
+                <div class="logo">
+                    <span class="material-symbols-outlined icone">
+                        school
+                    </span>
+                </div>
+                <h1 class="titulo">Média escolar</h1>
+                <p class="subtitulo">
+                    Digite as notas dos quatro bimestres
+                    e descubra sua situação.
+                </p>
+                <form onsubmit="calcular(event)">
+                    <div class="campo">
+                        <label class="destaque" for="aluno">
+                            Nome do aluno(a)
+                        </label>
+                        <span class="material-symbols-outlined icone destaque">
+                            person
+                        </span>
+                        <input 
+                            type="text"
+                            class="entrada"
+                            id="aluno"
+                            name="aluno"
+                            placeholder="Ex: Samuel Souza"
+                            maxlength="30"
+                            required
+                        >
+                    </div>
+
+                    <div class="campo">
+                        <label class="destaque" for="disciplina">
+                            Disciplina
+                        </label>
+                        <span class="material-symbols-outlined icone destaque">
+                            menu_book
+                        </span>
+                        <select class="entrada" name="disciplina" id="disciplina">
+                            <option value="">selecione...</option>
+                            <option value="Desenvolvimento Web">Desenvolvimento Web</option>
+                            <option value="Manutenção de Computadores">Manutenção de Computadores</option>
+                            <option value="Iniciação a Robótica">Iniciação a Robótica</option>
+                            <option value="Informática Básica">Informática Básica</option>
+                            <option value="Excel Avançado">Excel Avançado</option>
+                        </select>
+                    </div>
+
+                    <div class="linha">
+                        <div class="campo">
+                            <label class="destaque" for="n1">
+                                1º bimestre
+                            </label>
+                            <span class="material-symbols-outlined icone destaque">
+                                counter_1
+                            </span>
+                            <input 
+                                type="number"
+                                class="entrada"
+                                id="n1"
+                                name="n1"
+                                placeholder="0 a 10"
+                                step="0.01"
+                                required
+                            >
+                        </div>
+                        <div class="campo">
+                            <label class="destaque" for="n2">
+                                2º bimestre
+                            </label>
+                            <span class="material-symbols-outlined icone destaque">
+                                counter_2
+                            </span>
+                            <input 
+                                type="number"
+                                class="entrada"
+                                id="n2"
+                                name="n2"
+                                placeholder="0 a 10"
+                                step="0.01"
+                                required
+                            >
+                        </div>
+                    </div>
+
+                    <div class="linha">
+                        <div class="campo">
+                            <label class="destaque" for="n3">
+                                3º bimestre
+                            </label>
+                            <span class="material-symbols-outlined icone destaque">
+                                counter_3
+                            </span>
+                            <input 
+                                type="number"
+                                class="entrada"
+                                id="n3"
+                                name="n3"
+                                placeholder="0 a 10"
+                                step="0.01"
+                                required
+                            >
+                        </div>
+                        <div class="campo">
+                            <label class="destaque" for="n4">
+                                4º bimestre
+                            </label>
+                            <span class="material-symbols-outlined icone destaque">
+                                counter_4
+                            </span>
+                            <input 
+                                type="number"
+                                class="entrada"
+                                id="n4"
+                                name="n4"
+                                placeholder="0 a 10"
+                                step="0.01"
+                                required
+                            >
+                        </div>
+                    </div>
+
+                    <button type="submit" class="botao botao-primario">
+                        Calcular média
+                        <span class="material-symbols-outlined icone">
+                            arrow_forward
+                        </span>
+                    </button>
+
+                    <button type="reset" class="botao botao-suave">
+                        Tentar novamente
+                        <span class="material-symbols-outlined icone">
+                            refresh
+                        </span>
+                    </button>
+                </form>
+            </section>
+        </div>
+        <script src="assets/js/index.js"></script>
+    </body>
+</html>
